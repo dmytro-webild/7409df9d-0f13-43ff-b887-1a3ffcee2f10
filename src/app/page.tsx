@@ -9,7 +9,7 @@ import HeroBillboardRotatedCarousel from '@/components/sections/hero/HeroBillboa
 import InlineImageSplitTextAbout from '@/components/sections/about/InlineImageSplitTextAbout';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import PricingCardFive from '@/components/sections/pricing/PricingCardFive';
-import TestimonialCardSix from '@/components/sections/testimonial/TestimonialCardSix';
+import TestimonialCardTwo from '@/components/sections/testimonial/TestimonialCardTwo';
 
 export default function LandingPage() {
   return (
@@ -57,17 +57,18 @@ export default function LandingPage() {
   </div>
 
   <div id="testimonials" data-section="testimonials">
-      <TestimonialCardSix
+      <TestimonialCardTwo
       animationType="slide-up"
       textboxLayout="default"
       useInvertedBackground={false}
       testimonials={[
-        { id: "1", name: "Michael T.", handle: "Fox Point", testimonial: "Pure Auto detailing is unmatched. Professional, fast, and the non-toxic approach is a huge plus." },
+        { id: "1", name: "Michael T.", role: "Fox Point", testimonial: "Pure Auto detailing is unmatched. Professional, fast, and the non-toxic approach is a huge plus." },
       ]}
       title="What Our Clients Say"
       description="Join our community of satisfied clients who choose Pure for their detailing needs."
       containerClassName="!max-w-none !w-full"
       carouselClassName="min-h-[200px]"
+      carouselMode="auto"
     />
   </div>
 
