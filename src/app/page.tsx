@@ -34,6 +34,7 @@ export default function LandingPage() {
         { name: "Services", id: "#services" },
         { name: "Contact", id: "#contact" },
       ]}
+      button={{ text: "Book Now", href: "tel:2623651204" }}
       brandName="PURE AUTO"
     />
   </div>
@@ -45,6 +46,7 @@ export default function LandingPage() {
       background={{ variant: "plain" }}
       className="w-full h-screen"
       containerClassName="!max-w-none !w-full !px-0"
+      buttons={[{ text: "See Packages", href: "#pricing" }, { text: "Book Now", href: "tel:2623651204" }]}
       carouselItems={[
         { id: "1", imageSrc: "http://img.b2bpic.net/premium-photo/luxury-car-detailing-services_1426-15771.jpg?id=51510914&_wi=1", imageAlt: "Hero full-width image" },
         { id: "2", imageSrc: "http://img.b2bpic.net/premium-photo/luxury-car-detailing-services_1426-15771.jpg?id=51510914&_wi=2", imageAlt: "Hero full-width image" },
