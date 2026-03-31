@@ -81,8 +81,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       buttonClassName="py-4 px-8 text-lg font-bold"
       heading={[
-        { type: "text", content: "A Different Kind of " },
-        { type: "image", src: "http://img.b2bpic.net/free-photo/focused-photo-man-blue-uniform-works-with-broken-car-making-repairings_146671-16588.jpg", alt: "Service" },
+        { type: "text", content: "A Premium " },
         { type: "text", content: "Detailing Experience" },
       ]}
     />
