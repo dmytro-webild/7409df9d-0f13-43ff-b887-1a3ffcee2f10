@@ -7,7 +7,7 @@ import FeatureCardOne from '@/components/sections/feature/FeatureCardOne';
 import FooterCard from '@/components/sections/footer/FooterCard';
 import HeroBillboardRotatedCarousel from '@/components/sections/hero/HeroBillboardRotatedCarousel';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
-import PricingCardFive from '@/components/sections/pricing/PricingCardFive';
+import PricingCardNine from '@/components/sections/pricing/PricingCardNine';
 import TestimonialCardTen from '@/components/sections/testimonial/TestimonialCardTen';
 
 export default function LandingPage() {
@@ -94,21 +94,24 @@ export default function LandingPage() {
   </div>
 
   <div id="pricing" data-section="pricing">
-      <PricingCardFive
+      <PricingCardNine
       animationType="slide-up"
       textboxLayout="split"
       useInvertedBackground={false}
       textBoxButtonClassName="py-4 px-8 text-lg font-bold"
-      planButtonClassName="py-4 px-8 text-lg font-bold"
+      featuresListClassName="grid grid-cols-2 gap-4 text-sm"
       plans={[
         {
-          id: "basic", tag: "Intro", price: "$249", period: "/visit", description: "Pure Intro Deep Clean for first-time clients.", button: { text: "Book Now", href: "tel:2623651204" }, featuresTitle: "See Full Features", features: ["Full exterior hand wash & dry", "foam cannon pre-soak", "tire & rim cleaning + shine", "tire dressing", "door jambs cleaned", "windows exterior streak free", "trim dressing", "clay bar paint decontamination", "full interior vacuum", "floor mats deep cleaned", "dashboard cleaned & dressed", "console & cup holders detailed", "door panels & pockets cleaned", "interior windows streak free", "vents cleaned", "carpet extraction & shampoo", "leather deep clean & conditioning", "seat stain extraction", "odor elimination", "non-toxic products", "first time clients only", "we come to you"],
+          id: "basic", title: "Pure Intro", price: "$249", period: "/visit", features: ["Full exterior hand wash & dry", "foam cannon pre-soak", "tire & rim cleaning + shine", "tire dressing", "door jambs cleaned", "windows exterior streak free", "trim dressing", "clay bar paint decontamination", "full interior vacuum", "floor mats deep cleaned", "dashboard cleaned & dressed", "console & cup holders detailed", "door panels & pockets cleaned", "interior windows streak free", "vents cleaned", "carpet extraction & shampoo", "leather deep clean & conditioning", "seat stain extraction", "odor elimination", "non-toxic products", "first time clients only", "we come to you"],
+          button: { text: "Book Now", href: "tel:2623651204" },
         },
         {
-          id: "3month", tag: "Membership", price: "$224", period: "/mo", description: "3-Month Membership Plan.", button: { text: "Book Now", href: "tel:2623651204" }, featuresTitle: "See Full Features", features: ["One detail/mo for 3 months", "full exterior hand wash & dry", "foam cannon pre-soak", "tire & rim cleaning + shine", "tire dressing", "door jambs cleaned", "windows exterior streak free", "trim dressing", "full interior vacuum", "floor mats cleaned", "dashboard cleaned & dressed", "console & cup holders detailed", "door panels & pockets cleaned", "interior windows streak free", "vents cleaned", "odor elimination", "complimentary hand wax at month 1", "monthly scheduled appointments", "priority booking", "locked in rate", "save $165", "we come to you"],
+          id: "3month", title: "3-Month Member", price: "$224", period: "/mo", features: ["One detail/mo for 3 months", "full exterior hand wash & dry", "foam cannon pre-soak", "tire & rim cleaning + shine", "tire dressing", "door jambs cleaned", "windows exterior streak free", "trim dressing", "full interior vacuum", "floor mats cleaned", "dashboard cleaned & dressed", "console & cup holders detailed", "door panels & pockets cleaned", "interior windows streak free", "vents cleaned", "odor elimination", "complimentary hand wax at month 1", "monthly scheduled appointments", "priority booking", "locked in rate", "save $165", "we come to you"],
+          button: { text: "Book Now", href: "tel:2623651204" },
         },
         {
-          id: "6month", tag: "Elite", price: "$189", period: "/mo", description: "6-Month Elite Membership Plan.", button: { text: "Book Now", href: "tel:2623651204" }, featuresTitle: "See Full Features", features: ["One detail/mo for 6 months", "full exterior hand wash & dry", "foam cannon pre-soak", "tire & rim cleaning + shine", "tire dressing", "door jambs cleaned", "windows exterior streak free", "trim dressing", "full interior vacuum", "floor mats cleaned", "dashboard cleaned & dressed", "console & cup holders detailed", "door panels & pockets cleaned", "interior windows streak free", "vents cleaned", "odor elimination", "free engine bay detail at month 1", "free hand wax at months 1, 3 & 5", "VIP priority scheduling", "locked in rate", "$249 intro credit", "monthly scheduled appointments", "we come to you", "total value $2,024, you pay $1,134, you save $890"],
+          id: "6month", title: "6-Month Elite", price: "$189", period: "/mo", features: ["One detail/mo for 6 months", "full exterior hand wash & dry", "foam cannon pre-soak", "tire & rim cleaning + shine", "tire dressing", "door jambs cleaned", "windows exterior streak free", "trim dressing", "full interior vacuum", "floor mats cleaned", "dashboard cleaned & dressed", "console & cup holders detailed", "door panels & pockets cleaned", "interior windows streak free", "vents cleaned", "odor elimination", "free engine bay detail at month 1", "free hand wax at months 1, 3 & 5", "VIP priority scheduling", "locked in rate", "$249 intro credit", "monthly scheduled appointments", "we come to you", "total value $2,024, you pay $1,134, you save $890"],
+          button: { text: "Book Now", href: "tel:2623651204" },
         }
       ]}
       title="Choose Your Plan"
