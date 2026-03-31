@@ -5,7 +5,7 @@ import ReactLenis from "lenis/react";
 import ContactCenter from '@/components/sections/contact/ContactCenter';
 import FeatureCardOne from '@/components/sections/feature/FeatureCardOne';
 import FooterCard from '@/components/sections/footer/FooterCard';
-import HeroBillboardCarousel from '@/components/sections/hero/HeroBillboardCarousel';
+import HeroPersonalLinks from '@/components/sections/hero/HeroPersonalLinks';
 import InlineImageSplitTextAbout from '@/components/sections/about/InlineImageSplitTextAbout';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import PricingCardFive from '@/components/sections/pricing/PricingCardFive';
@@ -39,16 +39,13 @@ export default function LandingPage() {
   </div>
 
   <div id="hero" data-section="hero">
-      <HeroBillboardCarousel
+      <HeroPersonalLinks
       background={{ variant: "rotated-rays-static" }}
       title="Pure Results. Every Time."
-      description="Premium Mobile Detailing — We Come To You. Non-Toxic · Professional Grade · North Shore Milwaukee."
-      buttons={[
-        { text: "View Packages", href: "#packages" },
-        { text: "(262) 365-1204", href: "tel:2623651204" },
-      ]}
-      mediaItems={[
-        { imageSrc: "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=800&h=600&_wi=1", imageAlt: "Aesthetic detailing shot" }
+      linkCards={[
+        {
+          imageSrc: "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=800&h=600&_wi=1",          title: "Premium Mobile Detailing",          description: "We Come To You. Non-Toxic · Professional Grade · North Shore Milwaukee.",          button: { text: "View Packages", href: "#packages" }
+        }
       ]}
     />
   </div>
