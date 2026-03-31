@@ -62,6 +62,7 @@ export default function LandingPage() {
       description="Join our community of satisfied clients who choose Pure for their detailing needs."
       textboxLayout="default"
       useInvertedBackground={false}
+      containerClassName="!max-w-[1200px]"
       testimonials={[
         { id: "1", title: "Exceptional quality", quote: "Pure Auto detailing is unmatched. Professional, fast, and the non-toxic approach is a huge plus.", name: "Michael T.", role: "Fox Point" },
         { id: "2", title: "True professionals", quote: "They made my older car look brand new again. The attention to detail is remarkable.", name: "Sarah J.", role: "Whitefish Bay" },
