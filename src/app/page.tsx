@@ -156,7 +156,7 @@ export default function LandingPage() {
         variant: "plain"}}
       tag="Book Now"
       title="Ready for a Pure Clean?"
-      description="Call, text, or fill out the form below. We'll get back to you within the hour."
+      description="Call us at (262) 365-1204 to book now, or use the form below. We'll get back to you within the hour."
     />
   </div>
 
