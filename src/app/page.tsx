@@ -99,7 +99,9 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={false}
       textBoxButtonClassName="py-4 px-8 text-lg font-bold"
-      featuresListClassName="grid grid-cols-2 gap-4 text-sm"
+      featuresListClassName="grid grid-cols-1 gap-2 text-base"
+      featureTextClassName="text-base"
+      cardClassName="border-2 border-primary/20 shadow-lg hover:shadow-xl transition-all duration-300 rounded-2xl p-6"
       plans={[
         {
           id: "basic", title: "Pure Intro", price: "$249", period: "/visit", features: ["Full exterior hand wash & dry", "foam cannon pre-soak", "tire & rim cleaning + shine", "tire dressing", "door jambs cleaned", "windows exterior streak free", "trim dressing", "clay bar paint decontamination", "full interior vacuum", "floor mats deep cleaned", "dashboard cleaned & dressed", "console & cup holders detailed", "door panels & pockets cleaned", "interior windows streak free", "vents cleaned", "carpet extraction & shampoo", "leather deep clean & conditioning", "seat stain extraction", "odor elimination", "non-toxic products", "first time clients only", "we come to you"],
