@@ -55,12 +55,12 @@ export default function LandingPage() {
           text: "(262) 365-1204",          href: "tel:2623651204"},
       ]}
       carouselItems={[
-        { id: "h1", imageSrc: "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=800&h=600", imageAlt: "Detailing" },
+        { id: "h1", imageSrc: "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=800&h=600&_wi=1", imageAlt: "Detailing" },
         { id: "h2", imageSrc: "https://images.unsplash.com/photo-1594870430759-46702674c538?q=80&w=800&h=600", imageAlt: "Detailing" },
         { id: "h3", imageSrc: "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=80&w=800&h=600", imageAlt: "Detailing" },
-        { id: "h4", imageSrc: "https://images.unsplash.com/photo-1632911299999-31725597792c?q=80&w=800&h=600", imageAlt: "Detailing" },
-        { id: "h5", imageSrc: "https://images.unsplash.com/photo-1552930268-96b996160e90?q=80&w=800&h=600", imageAlt: "Detailing" },
-        { id: "h6", imageSrc: "https://images.unsplash.com/photo-1607862704489-7b33e693b1c5?q=80&w=800&h=600", imageAlt: "Detailing" },
+        { id: "h4", imageSrc: "https://images.unsplash.com/photo-1632911299999-31725597792c?q=80&w=800&h=600&_wi=1", imageAlt: "Detailing" },
+        { id: "h5", imageSrc: "https://images.unsplash.com/photo-1552930268-96b996160e90?q=80&w=800&h=600&_wi=1", imageAlt: "Detailing" },
+        { id: "h6", imageSrc: "https://images.unsplash.com/photo-1607862704489-7b33e693b1c5?q=80&w=800&h=600&_wi=1", imageAlt: "Detailing" },
       ]}
     />
   </div>
@@ -136,13 +136,13 @@ export default function LandingPage() {
         {
           id: "1",          name: "Michael T.",          date: "2025",          title: "BMW Owner",          quote: "Absolutely incredible results. My BMW looks better than the day I bought it.",          tag: "Fox Point",          avatarSrc: "http://img.b2bpic.net/free-photo/profile-portrait-young-woman-phone-hand-laptop-near_1163-2220.jpg",          imageSrc: "https://images.unsplash.com/photo-1507136566006-7c50a6ad0b63?q=80&w=800&h=600",          imageAlt: "luxury car detailing interior studio"},
         {
-          id: "2",          name: "Sarah M.",          date: "2025",          title: "Range Rover Owner",          quote: "The convenience alone is worth every penny. I'm on the 6-month plan now.",          tag: "Mequon",          avatarSrc: "http://img.b2bpic.net/free-photo/positive-young-businesswoman-pointing-camera_1262-5406.jpg",          imageSrc: "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=800&h=600",          imageAlt: "car interior cleaning detailer"},
+          id: "2",          name: "Sarah M.",          date: "2025",          title: "Range Rover Owner",          quote: "The convenience alone is worth every penny. I'm on the 6-month plan now.",          tag: "Mequon",          avatarSrc: "http://img.b2bpic.net/free-photo/positive-young-businesswoman-pointing-camera_1262-5406.jpg",          imageSrc: "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=800&h=600&_wi=2",          imageAlt: "car interior cleaning detailer"},
         {
-          id: "3",          name: "David R.",          date: "2025",          title: "Luxury Enthusiast",          quote: "Pure Auto Detailing is on another level. Professional, thorough, and the results speak for themselves.",          tag: "River Hills",          avatarSrc: "http://img.b2bpic.net/free-photo/young-happy-woman-talking-waitress-cafe_637285-8070.jpg",          imageSrc: "https://images.unsplash.com/photo-1632911299999-31725597792c?q=80&w=800&h=600",          imageAlt: "mobile car detailing van service"},
+          id: "3",          name: "David R.",          date: "2025",          title: "Luxury Enthusiast",          quote: "Pure Auto Detailing is on another level. Professional, thorough, and the results speak for themselves.",          tag: "River Hills",          avatarSrc: "http://img.b2bpic.net/free-photo/young-happy-woman-talking-waitress-cafe_637285-8070.jpg",          imageSrc: "https://images.unsplash.com/photo-1632911299999-31725597792c?q=80&w=800&h=600&_wi=2",          imageAlt: "mobile car detailing van service"},
         {
-          id: "4",          name: "Jane D.",          date: "2025",          title: "Corporate Client",          quote: "I love how easy it is to schedule and they always do a perfect job on our two family vehicles.",          tag: "Shorewood",          avatarSrc: "http://img.b2bpic.net/free-photo/portrait-young-female-with-glasses_23-2148415937.jpg",          imageSrc: "https://images.unsplash.com/photo-1552930268-96b996160e90?q=80&w=800&h=600",          imageAlt: "eco friendly car detailing products"},
+          id: "4",          name: "Jane D.",          date: "2025",          title: "Corporate Client",          quote: "I love how easy it is to schedule and they always do a perfect job on our two family vehicles.",          tag: "Shorewood",          avatarSrc: "http://img.b2bpic.net/free-photo/portrait-young-female-with-glasses_23-2148415937.jpg",          imageSrc: "https://images.unsplash.com/photo-1552930268-96b996160e90?q=80&w=800&h=600&_wi=2",          imageAlt: "eco friendly car detailing products"},
         {
-          id: "5",          name: "Robert S.",          date: "2025",          title: "Car Enthusiast",          quote: "Consistently excellent service. The mobile convenience is a total game changer for my busy schedule.",          tag: "Bayside",          avatarSrc: "http://img.b2bpic.net/free-photo/portrait-young-female-with-glasses_23-2148415937.jpg",          imageSrc: "https://images.unsplash.com/photo-1607862704489-7b33e693b1c5?q=80&w=800&h=600",          imageAlt: "showroom car finish reflection"},
+          id: "5",          name: "Robert S.",          date: "2025",          title: "Car Enthusiast",          quote: "Consistently excellent service. The mobile convenience is a total game changer for my busy schedule.",          tag: "Bayside",          avatarSrc: "http://img.b2bpic.net/free-photo/portrait-young-female-with-glasses_23-2148415937.jpg",          imageSrc: "https://images.unsplash.com/photo-1607862704489-7b33e693b1c5?q=80&w=800&h=600&_wi=2",          imageAlt: "showroom car finish reflection"},
       ]}
       title="What Our Clients Say"
       description="Join our community of satisfied clients who choose Pure for their detailing needs."
