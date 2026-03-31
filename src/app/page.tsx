@@ -46,8 +46,8 @@ export default function LandingPage() {
       className="w-full h-screen"
       containerClassName="!max-w-none !w-full !px-0"
       carouselItems={[
-        { id: "1", imageSrc: "http://img.b2bpic.net/premium-photo/luxury-car-detailing-services_1426-15771.jpg?id=51510914", imageAlt: "Hero full-width image" },
-        { id: "2", imageSrc: "http://img.b2bpic.net/premium-photo/luxury-car-detailing-services_1426-15771.jpg?id=51510914", imageAlt: "Hero full-width image" },
+        { id: "1", imageSrc: "http://img.b2bpic.net/premium-photo/luxury-car-detailing-services_1426-15771.jpg?id=51510914&_wi=1", imageAlt: "Hero full-width image" },
+        { id: "2", imageSrc: "http://img.b2bpic.net/premium-photo/luxury-car-detailing-services_1426-15771.jpg?id=51510914&_wi=2", imageAlt: "Hero full-width image" },
         { id: "3", imageSrc: "http://img.b2bpic.net/premium-photo/worker-wipes-steering-wheel-car-dry-cleaning-interior-washing-detailing-studio_199620-12955.jpg?id=37829428", imageAlt: "Hero full-width image" },
         { id: "4", imageSrc: "http://img.b2bpic.net/premium-photo/car-interior-cleaning-car-detailing_281858-5458.jpg?id=413392357", imageAlt: "Hero full-width image" },
         { id: "5", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bi0Av8V14PAHxRZBMlOWdD0Myq/uploaded-1774959491665-hm25vjw1.jpg?_wi=5", imageAlt: "Hero full-width image" },
