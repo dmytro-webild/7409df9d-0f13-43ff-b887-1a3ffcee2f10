@@ -9,7 +9,7 @@ import HeroBillboardRotatedCarousel from '@/components/sections/hero/HeroBillboa
 import InlineImageSplitTextAbout from '@/components/sections/about/InlineImageSplitTextAbout';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import PricingCardFive from '@/components/sections/pricing/PricingCardFive';
-import TestimonialCardFive from '@/components/sections/testimonial/TestimonialCardFive';
+import TestimonialCardTen from '@/components/sections/testimonial/TestimonialCardTen';
 
 export default function LandingPage() {
   return (
@@ -57,14 +57,13 @@ export default function LandingPage() {
   </div>
 
   <div id="testimonials" data-section="testimonials">
-      <TestimonialCardFive
-      textboxLayout="split"
+      <TestimonialCardTen
+      textboxLayout="default"
       useInvertedBackground={false}
       testimonials={[
-        {
-          id: "1", name: "Michael T.", date: "2025", title: "BMW Owner", quote: "Absolutely incredible results. My BMW looks better than the day I bought it.", tag: "Fox Point - BMW", avatarSrc: "http://img.b2bpic.net/free-photo/profile-portrait-young-woman-phone-hand-laptop-near_1163-2220.jpg", imageSrc: "https://images.unsplash.com/photo-1507136566006-7c50a6ad0b63?q=80&w=800&h=600", imageAlt: "luxury car detailing interior studio"},
-        { id: "2", name: "Sarah M.", date: "2025", title: "Range Rover Owner", quote: "The convenience alone is worth every penny. I'm on the 6-month plan now.", tag: "Mequon - Range Rover", avatarSrc: "http://img.b2bpic.net/free-photo/positive-young-businesswoman-pointing-camera_1262-5406.jpg", imageSrc: "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=800&h=600&_wi=2", imageAlt: "car interior cleaning detailer"},
-        { id: "3", name: "David R.", date: "2025", title: "Luxury Enthusiast", quote: "Pure Auto Detailing is on another level. Professional, thorough, and the results speak for themselves.", tag: "River Hills - Porsche", avatarSrc: "http://img.b2bpic.net/free-photo/young-happy-woman-talking-waitress-cafe_637285-8070.jpg", imageSrc: "https://images.unsplash.com/photo-1632911299999-31725597792c?q=80&w=800&h=600&_wi=2", imageAlt: "mobile car detailing van service"},
+        { id: "1", title: "BMW Owner", quote: "Absolutely incredible results. My BMW looks better than the day I bought it.", name: "Michael T.", role: "Fox Point" },
+        { id: "2", title: "Range Rover Owner", quote: "The convenience alone is worth every penny. I'm on the 6-month plan now.", name: "Sarah M.", role: "Mequon" },
+        { id: "3", title: "Luxury Enthusiast", quote: "Pure Auto Detailing is on another level. Professional, thorough, and the results speak for themselves.", name: "David R.", role: "River Hills" },
       ]}
       title="What Our Clients Say"
       description="Join our community of satisfied clients who choose Pure for their detailing needs."
