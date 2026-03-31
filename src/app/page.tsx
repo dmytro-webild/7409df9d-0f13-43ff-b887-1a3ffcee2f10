@@ -35,7 +35,7 @@ export default function LandingPage() {
         { name: "Contact", id: "#contact" },
       ]}
       button={{ text: "Book Now", href: "tel:2623651204" }}
-      brandName="PURE AUTO"
+      brandName="PURE AUTO DETAILING"
     />
   </div>
 
