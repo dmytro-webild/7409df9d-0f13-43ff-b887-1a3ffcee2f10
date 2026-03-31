@@ -9,7 +9,7 @@ import HeroBillboardRotatedCarousel from '@/components/sections/hero/HeroBillboa
 import InlineImageSplitTextAbout from '@/components/sections/about/InlineImageSplitTextAbout';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import PricingCardFive from '@/components/sections/pricing/PricingCardFive';
-import TestimonialCardOne from '@/components/sections/testimonial/TestimonialCardOne';
+import TestimonialCardSix from '@/components/sections/testimonial/TestimonialCardSix';
 
 export default function LandingPage() {
   return (
@@ -57,20 +57,19 @@ export default function LandingPage() {
   </div>
 
   <div id="testimonials" data-section="testimonials">
-      <TestimonialCardOne
-      carouselMode="auto"
-      gridVariant="timeline"
+      <TestimonialCardSix
       animationType="slide-up"
       textboxLayout="default"
       useInvertedBackground={false}
       testimonials={[
-        { id: "1", name: "Michael T.", role: "Fox Point", company: "BMW Owner", rating: 5 },
-        { id: "2", name: "Sarah M.", role: "Mequon", company: "Range Rover Owner", rating: 5 },
-        { id: "3", name: "David R.", role: "River Hills", company: "Luxury Enthusiast", rating: 5 },
+        { id: "1", name: "Michael T.", handle: "Fox Point", testimonial: "Pure Auto detailing is unmatched. Professional, fast, and the non-toxic approach is a huge plus." },
+        { id: "2", name: "Sarah M.", handle: "Mequon", testimonial: "Fantastic service. My Range Rover looks brand new every single time they visit." },
+        { id: "3", name: "David R.", handle: "River Hills", testimonial: "Incredible convenience and show-room quality results without the hassle of drop-offs." },
       ]}
       title="What Our Clients Say"
       description="Join our community of satisfied clients who choose Pure for their detailing needs."
       containerClassName="!max-w-none !w-full"
+      carouselClassName="min-h-[200px]"
     />
   </div>
 
