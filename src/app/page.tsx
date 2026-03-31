@@ -51,7 +51,7 @@ export default function LandingPage() {
         { id: "3", imageSrc: "http://img.b2bpic.net/premium-photo/worker-wipes-steering-wheel-car-dry-cleaning-interior-washing-detailing-studio_199620-12955.jpg?id=37829428", imageAlt: "Hero full-width image" },
         { id: "4", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bi0Av8V14PAHxRZBMlOWdD0Myq/uploaded-1774959491665-hm25vjw1.jpg?_wi=4", imageAlt: "Hero full-width image" },
         { id: "5", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bi0Av8V14PAHxRZBMlOWdD0Myq/uploaded-1774959491665-hm25vjw1.jpg?_wi=5", imageAlt: "Hero full-width image" },
-        { id: "6", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bi0Av8V14PAHxRZBMlOWdD0Myq/uploaded-1774959491665-hm25vjw1.jpg?_wi=6", imageAlt: "Hero full-width image" }
+        { id: "6", imageSrc: "http://img.b2bpic.net/free-photo/car-wash-detailing-station_1303-22307.jpg?id=8380344", imageAlt: "Hero full-width image" }
       ]}
     />
   </div>
