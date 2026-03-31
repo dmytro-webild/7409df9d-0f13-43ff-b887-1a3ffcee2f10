@@ -5,7 +5,7 @@ import ReactLenis from "lenis/react";
 import ContactCenter from '@/components/sections/contact/ContactCenter';
 import FeatureCardOne from '@/components/sections/feature/FeatureCardOne';
 import FooterCard from '@/components/sections/footer/FooterCard';
-import HeroPersonalLinks from '@/components/sections/hero/HeroPersonalLinks';
+import HeroBillboardRotatedCarousel from '@/components/sections/hero/HeroBillboardRotatedCarousel';
 import InlineImageSplitTextAbout from '@/components/sections/about/InlineImageSplitTextAbout';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import PricingCardFive from '@/components/sections/pricing/PricingCardFive';
@@ -39,13 +39,19 @@ export default function LandingPage() {
   </div>
 
   <div id="hero" data-section="hero">
-      <HeroPersonalLinks
-      background={{ variant: "rotated-rays-static" }}
+      <HeroBillboardRotatedCarousel
       title="Pure Results. Every Time."
-      linkCards={[
-        {
-          imageSrc: "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=800&h=600&_wi=1",          title: "Premium Mobile Detailing",          description: "We Come To You. Non-Toxic · Professional Grade · North Shore Milwaukee.",          button: { text: "View Packages", href: "#packages" }
-        }
+      description="Premium mobile detailing tailored for your vehicle."
+      background={{ variant: "plain" }}
+      className="w-full h-screen"
+      containerClassName="!max-w-none !w-full !px-0"
+      carouselItems={[
+        { id: "1", imageSrc: "http://img.b2bpic.net/premium-photo/professional-man-with-polishing-tool-polishing-black-car-garage-detailing-varnish-care-scratch-removal_338491-26219.jpg?id=392390845", imageAlt: "Hero full-width image" },
+        { id: "2", imageSrc: "http://img.b2bpic.net/premium-photo/professional-man-with-polishing-tool-polishing-black-car-garage-detailing-varnish-care-scratch-removal_338491-26219.jpg?id=392390845", imageAlt: "Hero full-width image" },
+        { id: "3", imageSrc: "http://img.b2bpic.net/premium-photo/worker-wipes-steering-wheel-car-dry-cleaning-interior-washing-detailing-studio_199620-12955.jpg?id=37829428", imageAlt: "Hero full-width image" },
+        { id: "4", imageSrc: "http://img.b2bpic.net/premium-photo/car-interior-cleaning-car-detailing_281858-5458.jpg?id=413392357", imageAlt: "Hero full-width image" },
+        { id: "5", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bi0Av8V14PAHxRZBMlOWdD0Myq/uploaded-1774959491665-hm25vjw1.jpg?_wi=5", imageAlt: "Hero full-width image" },
+        { id: "6", imageSrc: "http://img.b2bpic.net/free-photo/car-wash-detailing-station_1303-22307.jpg?id=8380344", imageAlt: "Hero full-width image" }
       ]}
     />
   </div>
