@@ -99,8 +99,8 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={false}
       textBoxButtonClassName="py-4 px-8 text-lg font-bold"
-      featuresListClassName="grid grid-cols-1 gap-2 text-base"
-      featureTextClassName="text-base"
+      featuresListClassName="grid grid-cols-1 md:grid-cols-2 gap-2 text-base"
+      featureTextClassName="text-sm"
       cardClassName="border-2 border-primary/20 shadow-lg hover:shadow-xl transition-all duration-300 rounded-2xl p-6"
       plans={[
         {
