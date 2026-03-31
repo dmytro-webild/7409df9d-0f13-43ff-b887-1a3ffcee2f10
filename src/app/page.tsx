@@ -9,7 +9,7 @@ import HeroBillboardRotatedCarousel from '@/components/sections/hero/HeroBillboa
 import InlineImageSplitTextAbout from '@/components/sections/about/InlineImageSplitTextAbout';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import PricingCardFive from '@/components/sections/pricing/PricingCardFive';
-import TestimonialCardTen from '@/components/sections/testimonial/TestimonialCardTen';
+import TestimonialCardOne from '@/components/sections/testimonial/TestimonialCardOne';
 
 export default function LandingPage() {
   return (
@@ -57,16 +57,20 @@ export default function LandingPage() {
   </div>
 
   <div id="testimonials" data-section="testimonials">
-      <TestimonialCardTen
+      <TestimonialCardOne
+      carouselMode="auto"
+      gridVariant="timeline"
+      animationType="slide-up"
       textboxLayout="default"
       useInvertedBackground={false}
       testimonials={[
-        { id: "1", title: "BMW Owner", quote: "Absolutely incredible results. My BMW looks better than the day I bought it.", name: "Michael T.", role: "Fox Point" },
-        { id: "2", title: "Range Rover Owner", quote: "The convenience alone is worth every penny. I'm on the 6-month plan now.", name: "Sarah M.", role: "Mequon" },
-        { id: "3", title: "Luxury Enthusiast", quote: "Pure Auto Detailing is on another level. Professional, thorough, and the results speak for themselves.", name: "David R.", role: "River Hills" },
+        { id: "1", name: "Michael T.", role: "Fox Point", company: "BMW Owner", rating: 5 },
+        { id: "2", name: "Sarah M.", role: "Mequon", company: "Range Rover Owner", rating: 5 },
+        { id: "3", name: "David R.", role: "River Hills", company: "Luxury Enthusiast", rating: 5 },
       ]}
       title="What Our Clients Say"
       description="Join our community of satisfied clients who choose Pure for their detailing needs."
+      containerClassName="!max-w-none !w-full"
     />
   </div>
 
