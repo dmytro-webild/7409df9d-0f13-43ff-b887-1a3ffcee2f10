@@ -70,32 +70,32 @@ export default function LandingPage() {
       carouselItems={[
         {
           id: "h1",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=s7i4qp",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=s7i4qp&_wi=1",
           imageAlt: "Detailing",
         },
         {
           id: "h2",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=s7i4qp",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=s7i4qp&_wi=2",
           imageAlt: "Detailing",
         },
         {
           id: "h3",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=s7i4qp",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=s7i4qp&_wi=3",
           imageAlt: "Detailing",
         },
         {
           id: "h4",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=s7i4qp",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=s7i4qp&_wi=4",
           imageAlt: "Detailing",
         },
         {
           id: "h5",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=s7i4qp",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=s7i4qp&_wi=5",
           imageAlt: "Detailing",
         },
         {
           id: "h6",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=s7i4qp",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=s7i4qp&_wi=6",
           imageAlt: "Detailing",
         },
       ]}
@@ -133,17 +133,17 @@ export default function LandingPage() {
         {
           title: "We Come To You",
           description: "No drop off. No waiting. We bring everything directly to your home or office.",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-young-businessman-bike-shop_23-2149039018.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-young-businessman-bike-shop_23-2149039018.jpg?_wi=1",
         },
         {
           title: "Non-Toxic Products",
           description: "Every service uses professional grade non-toxic products safe for pets and children.",
-          imageSrc: "http://img.b2bpic.net/free-psd/pressure-washing-service-instagram-posts_23-2151063488.jpg",
+          imageSrc: "http://img.b2bpic.net/free-psd/pressure-washing-service-instagram-posts_23-2151063488.jpg?_wi=1",
         },
         {
           title: "Premium Results",
           description: "Showroom quality results on every visit. We treat every vehicle like it's our own.",
-          imageSrc: "http://img.b2bpic.net/free-photo/abstract-blur-car-parking_74190-4393.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/abstract-blur-car-parking_74190-4393.jpg?_wi=1",
         },
       ]}
       title="Why Choose Pure"
@@ -233,7 +233,7 @@ export default function LandingPage() {
           quote: "Absolutely incredible results. My BMW looks better than the day I bought it.",
           tag: "Fox Point",
           avatarSrc: "http://img.b2bpic.net/free-photo/profile-portrait-young-woman-phone-hand-laptop-near_1163-2220.jpg",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=s7i4qp",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=s7i4qp&_wi=7",
           imageAlt: "luxury car detailing interior studio",
         },
         {
@@ -255,7 +255,7 @@ export default function LandingPage() {
           quote: "Pure Auto Detailing is on another level. Professional, thorough, and the results speak for themselves.",
           tag: "River Hills",
           avatarSrc: "http://img.b2bpic.net/free-photo/young-happy-woman-talking-waitress-cafe_637285-8070.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-young-businessman-bike-shop_23-2149039018.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-young-businessman-bike-shop_23-2149039018.jpg?_wi=2",
           imageAlt: "mobile car detailing van service",
         },
         {
@@ -266,7 +266,7 @@ export default function LandingPage() {
           quote: "I love how easy it is to schedule and they always do a perfect job on our two family vehicles.",
           tag: "Shorewood",
           avatarSrc: "http://img.b2bpic.net/free-photo/portrait-young-female-with-glasses_23-2148415937.jpg",
-          imageSrc: "http://img.b2bpic.net/free-psd/pressure-washing-service-instagram-posts_23-2151063488.jpg",
+          imageSrc: "http://img.b2bpic.net/free-psd/pressure-washing-service-instagram-posts_23-2151063488.jpg?_wi=2",
           imageAlt: "eco friendly car detailing products",
         },
         {
@@ -277,7 +277,7 @@ export default function LandingPage() {
           quote: "Consistently excellent service. The mobile convenience is a total game changer for my busy schedule.",
           tag: "Bayside",
           avatarSrc: "http://img.b2bpic.net/free-photo/portrait-young-female-with-glasses_23-2148415937.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/abstract-blur-car-parking_74190-4393.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/abstract-blur-car-parking_74190-4393.jpg?_wi=2",
           imageAlt: "showroom car finish reflection",
         },
       ]}
