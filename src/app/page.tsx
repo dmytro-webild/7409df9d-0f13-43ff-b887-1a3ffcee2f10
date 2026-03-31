@@ -128,20 +128,20 @@ export default function LandingPage() {
         {
           id: "basic",          tag: "Intro",          price: "$249",          period: "/visit",          description: "Pure Intro Deep Clean for first-time clients.",          button: {
             text: "Book Now",            href: "tel:2623651204"},
-          featuresTitle: "Includes:",          features: [
-            "Full exterior hand wash",            "Interior vacuum",            "Dashboard cleaning",            "Floor mat shampoo",            "Non-toxic products",            "Complete window clean",            "Tire dressing"],
+          featuresTitle: "See Full Features",          features: [
+            "Full exterior hand wash",            "Interior vacuum",            "Dashboard cleaning",            "Floor mat shampoo",            "Non-toxic products",            "Complete window clean",            "Tire dressing",            "Leather protection boost",            "Console surface treatment",            "Air vent sterilization"],
         },
         {
           id: "3month",          tag: "Maintenance",          price: "$224",          period: "/mo",          description: "3-Month Membership Plan.",          button: {
             text: "Book Now",            href: "tel:2623651204"},
-          featuresTitle: "Includes:",          features: [
-            "Monthly detailing visits",            "Exterior hand wash",            "Full interior deep clean",            "Hand wax at month 1",            "Priority booking slots",            "Locked in member rate",            "Air freshener treatment"],
+          featuresTitle: "See Full Features",          features: [
+            "Monthly detailing visits",            "Exterior hand wash",            "Full interior deep clean",            "Hand wax at month 1",            "Priority booking slots",            "Locked in member rate",            "Air freshener treatment",            "Seasonal paint sealant",            "Wheels & rims deep clean",            "Trunk organizing service"],
         },
         {
           id: "6month",          tag: "Elite",          price: "$189",          period: "/mo",          description: "6-Month Elite Membership Plan.",          button: {
             text: "Book Now",            href: "tel:2623651204"},
-          featuresTitle: "Includes:",          features: [
-            "Engine bay detail",            "Monthly detailing visits",            "Hand wax 3 times",            "Priority scheduling",            "Leather conditioning",            "Lifetime rate lock",            "Glass sealant treatment"],
+          featuresTitle: "See Full Features",          features: [
+            "Engine bay detail",            "Monthly detailing visits",            "Hand wax 3 times",            "Priority scheduling",            "Leather conditioning",            "Lifetime rate lock",            "Glass sealant treatment",            "Ceramic hybrid wax coating",            "Detailed door jamb cleaning",            "Full cabin ozone treatment"],
         },
       ]}
       title="Choose Your Plan"
