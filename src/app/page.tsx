@@ -9,7 +9,7 @@ import HeroBillboardRotatedCarousel from '@/components/sections/hero/HeroBillboa
 import InlineImageSplitTextAbout from '@/components/sections/about/InlineImageSplitTextAbout';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import PricingCardFive from '@/components/sections/pricing/PricingCardFive';
-import TestimonialCardTwo from '@/components/sections/testimonial/TestimonialCardTwo';
+import TestimonialCardTen from '@/components/sections/testimonial/TestimonialCardTen';
 
 export default function LandingPage() {
   return (
@@ -57,18 +57,17 @@ export default function LandingPage() {
   </div>
 
   <div id="testimonials" data-section="testimonials">
-      <TestimonialCardTwo
-      animationType="slide-up"
+      <TestimonialCardTen
+      title="What Our Clients Say"
+      description="Join our community of satisfied clients who choose Pure for their detailing needs."
       textboxLayout="default"
       useInvertedBackground={false}
       testimonials={[
-        { id: "1", name: "Michael T.", role: "Fox Point", testimonial: "Pure Auto detailing is unmatched. Professional, fast, and the non-toxic approach is a huge plus." },
+        { id: "1", title: "Exceptional quality", quote: "Pure Auto detailing is unmatched. Professional, fast, and the non-toxic approach is a huge plus.", name: "Michael T.", role: "Fox Point" },
+        { id: "2", title: "True professionals", quote: "They made my older car look brand new again. The attention to detail is remarkable.", name: "Sarah J.", role: "Whitefish Bay" },
+        { id: "3", title: "Convenient and thorough", quote: "The fact they come to my office is a game changer. Super efficient and high quality work.", name: "David K.", role: "Bayside" },
+        { id: "4", title: "Highly recommended", quote: "My car has never looked cleaner. You can tell they really care about the products they use.", name: "Elena M.", role: "Shorewood" }
       ]}
-      title="What Our Clients Say"
-      description="Join our community of satisfied clients who choose Pure for their detailing needs."
-      containerClassName="!max-w-none !w-full"
-      carouselClassName="min-h-[200px]"
-      carouselMode="auto"
     />
   </div>
 
