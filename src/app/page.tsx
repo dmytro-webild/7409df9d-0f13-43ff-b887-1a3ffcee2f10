@@ -76,17 +76,6 @@ export default function LandingPage() {
     />
   </div>
 
-  <div id="about" data-section="about">
-      <InlineImageSplitTextAbout
-      useInvertedBackground={false}
-      buttonClassName="py-4 px-8 text-lg font-bold"
-      heading={[
-        { type: "text", content: "A Premium " },
-        { type: "text", content: "Detailing Experience" },
-      ]}
-    />
-  </div>
-
   <div id="features" data-section="features">
       <FeatureCardOne
       animationType="slide-up"
@@ -118,6 +107,9 @@ export default function LandingPage() {
         },
         {
           id: "3month", tag: "Maintenance", price: "$224", period: "/mo", description: "3-Month Membership Plan.", button: { text: "Book Now", href: "tel:2623651204" }, featuresTitle: "See Full Features", features: ["Monthly detailing visits", "Exterior hand wash", "Full interior deep clean"],
+        },
+        {
+          id: "6month", tag: "Pro", price: "$199", period: "/mo", description: "6-Month Membership Plan.", button: { text: "Book Now", href: "tel:2623651204" }, featuresTitle: "See Full Features", features: ["Bi-weekly detailing visits", "Full exterior and interior detail", "Engine bay cleaning included"],
         }
       ]}
       title="Choose Your Plan"
